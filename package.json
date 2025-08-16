@@ -1,0 +1,17 @@
+{
+  "name": "ml-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "tsx": "^4.20.4"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ts": "tsx",
+    "start": "tsx 001-sigmoid.ts",
+    "dev": "tsx watch 001-sigmoid.ts"
+  },
+  "author": "",
+  "license": "ISC"
+}
